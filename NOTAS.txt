@@ -1,0 +1,3 @@
+NOTAS:
+
+= crear primer servicio, leer archivos csv, convertirlos a json
